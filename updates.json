@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest_version": "2.2.8",
+  "latest_version": "3.0.0",
   "from_version_hint": "",
   "from_versions": [
     "2.0.0",
@@ -48,19 +48,20 @@
     "2.2.3",
     "2.2.4",
     "2.2.5",
-    "2.2.6"
+    "2.2.6",
+    "2.2.8"
   ],
-  "release_title": "v2.2.8 - Vinculacion del telefono con un toque, atajos de teclado y descargas verificadas",
-  "release_notes_md": "# Version 2.2.8\n\nSound Co-Pilot 2.2.8 vincula el telefono con un toque, agrega atajos de teclado para\nlos stems y un temporizador de pausa, y corrige la conexion y las descargas de la\naplicacion movil. Incluye ademas todo lo preparado para la 2.2.7, que no se publico\npor separado. No agrega dependencias nuevas.\n\n## Aplicacion movil\n\n- Vinculacion con un toque: al pulsar Buscar mi PC en el telefono, la PC muestra un\n  aviso con Permitir y Rechazar. El codigo de 6 digitos sigue funcionando.\n- Configuracion > Telefono muestra el telefono vinculado y su ultima conexion, y\n  Desvincular telefono le retira el acceso.\n- Un telefono conectado por la red local ya completa la conexion (antes recibia un\n  error 403 despues de encontrar la PC).\n- Cada stem se envia con su huella SHA-256 para que la aplicacion movil detecte y vuelva\n  a descargar las copias danadas.\n- La vinculacion con un toque y la verificacion de descargas requieren la aplicacion\n  movil actualizada.\n\n## Biblioteca y reproduccion\n\n- Atajos de teclado: 1 a 4 silencian o activan voz, bateria, bajo y resto; 0 los\n  restaura; ? muestra todos los atajos.\n- Temporizador de pausa: 15, 30, 45 o 60 minutos, o al terminar la pista.\n- Las pistas sin artista identificado ya no muestran ni locutan \"Artista detectado\".\n- DJ RAM vuelve a obtener el album y el ano de las pistas desde iTunes.\n\n## Sound Co-Pilot Device\n\n- Nivel de bateria en la barra del Device cuando el firmware lo informa.\n\n## Tambien incluye (preparado para la 2.2.7)\n\n- Seccion Spotify y YouTube Music, con playlists de YouTube Music vinculadas sin cuenta.\n- Recorrido de bienvenida, lista de pistas arriba, arranque mas rapido y tema Aurora.\n- Device en modo App mas rapido, con portada a color para la pantalla de 2.8 pulgadas.\n- Seguridad: el servidor local rechaza peticiones de paginas web ajenas. Se recomienda\n  actualizar.\n\n## Actualizacion\n\nEl paquete es acumulativo y cubre todas las versiones oficiales desde la 2.1.1 hasta la\n2.2.6. Conserva configuracion, biblioteca, tokens, audio, modelos y resultados del\nusuario. La aplicacion se reinicia al terminar.\n",
-  "published_at_utc_iso": "2026-11-22T01:43:06.215605+00:00",
-  "package_id": "Sound-Co-Pilot-2.1.1-to-2.2.8-cumulative",
-  "patch_sha256": "6d59f16f3354a29a82a13cd21a6f73c0e68e3442881d44a6105c2deba2245b20",
-  "payload_total_bytes": 8336016,
+  "release_title": "v3.0.0 - Interfaz nueva, letra sincronizada y configuracion a pantalla completa",
+  "release_notes_md": "# Version 3.0.0\n\nSound Co-Pilot 3.0.0 estrena una interfaz nueva, letra sincronizada de las canciones y una\nConfiguracion a pantalla completa. La interfaz clasica sigue disponible. No agrega\ndependencias nuevas.\n\n## Interfaz nueva\n\n- Toda la navegacion en la barra lateral, agrupada en Audio y Herramientas.\n- Panel Sonando a la derecha con la mesa de mezcla completa en pestanas: Mezcla, EQ,\n  Master y Letra.\n- Intro animada del logo de DJ RAM al arrancar, fluida aunque la biblioteca sea grande.\n- Para volver a la interfaz clasica: Configuracion > Apariencia > Usar la interfaz nueva.\n\n## Letra sincronizada\n\n- Pestana Letra del panel Sonando: la linea actual se resalta y avanza sola; pulsar una\n  linea salta a esa parte de la cancion.\n- Marca el coro y las partes instrumentales, y permite elegir que artista canta cada\n  seccion.\n- Fuente: LRCLIB (se envian titulo, artista y duracion de la cancion; se puede apagar) o\n  transcripcion con IA de la voz separada, a peticion.\n- Con la censura del Modo explicito activa, la letra oculta las mismas palabras que el\n  audio.\n\n## Configuracion y apariencia\n\n- Configuracion a pantalla completa con pestanas por categoria y atajos Q/E, flechas,\n  Ctrl+F y Esc.\n- EQ parametrico por stems redisenado con los colores de cada tema.\n- La ventana, la barra de tareas y el panel multimedia de Windows muestran la cancion y el\n  icono de DJ RAM.\n\n## Correcciones\n\n- El recuadro de DJ RAM (Modo Alexa) ya no queda oculto detras del reproductor.\n- Modo explicito: una groseria seguida de un signo de exclamacion ahora si se censura.\n- Aplicacion movil: un titulo numerico o una duracion escrita como m:ss ya no impiden\n  sincronizar el catalogo.\n- Los selectores de graficas por hueco ya no recortan el nombre de la grafica.\n",
+  "published_at_utc_iso": "2026-11-29T01:34:35.275964+00:00",
+  "package_id": "Sound-Co-Pilot-2.1.1-to-3.0.0-cumulative",
+  "patch_sha256": "c412db9a22cbbc419203152b64964de0ca29beb5dcb7176c0a42016f8637873f",
+  "payload_total_bytes": 8518502,
   "requires_restart": true,
   "requires_reinstall_requirements": true,
-  "asset_name": "Sound-Co-Pilot-2.1.1-to-2.2.8-cumulative.scpup",
-  "asset_download_api_url": "https://api.github.com/repos/omarp4304-cyber/sound-co-pilot-updates/releases/assets/777500198",
-  "asset_size_bytes": 4860956,
+  "asset_name": "Sound-Co-Pilot-2.1.1-to-3.0.0-cumulative.scpup",
+  "asset_download_api_url": "https://api.github.com/repos/omarp4304-cyber/sound-co-pilot-updates/releases/assets/806667926",
+  "asset_size_bytes": 4916315,
   "github_repo": "omarp4304-cyber/sound-co-pilot-updates",
-  "release_tag": "v2.2.8"
+  "release_tag": "v3.0.0"
 }
