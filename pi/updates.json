@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "edicion": "Sound Co-Pilot Pi Edition",
+  "latest_version": "1.0.0",
+  "release_tag": "pi-v1.0.0",
+  "notas_md": "# Sound Co-Pilot Pi Edition 1.0.0\n\nPrimera version de Sound Co-Pilot para Raspberry Pi 4 (Raspberry Pi OS Bookworm de 64 bits).\n\n- Instalacion en un comando y actualizaciones desde Configuracion > Reproduccion, con vuelta a la version anterior.\n- Stems con Ligero+ en ONNX Runtime, Audio Lab de 6 stems, M.E.A. ligero, DJ RAM con Ollama y voz Piper.\n- Separacion hibrida: si tu PC esta encendida, la Pi usa su GPU.\n- Al actualizar se conservan tu biblioteca, playlists, PIN y ajustes.\n",
+  "paquete": {
+    "nombre": "Sound-Co-Pilot-Pi-Edition-1.0.0.tar.gz",
+    "url": "https://github.com/omarp4304-cyber/sound-co-pilot-updates/releases/download/pi-v1.0.0/Sound-Co-Pilot-Pi-Edition-1.0.0.tar.gz",
+    "sha256": "7d0c952f9abb160c1f8ae1d6ed5806763d2b7d71056203436cbb54d006bf15f0",
+    "bytes": 3909634
+  },
+  "modelos": {
+    "nombre": "Sound-Co-Pilot-Pi-Edition-modelos-onnx-1.0.0.tar.gz",
+    "url": "https://github.com/omarp4304-cyber/sound-co-pilot-updates/releases/download/pi-v1.0.0/Sound-Co-Pilot-Pi-Edition-modelos-onnx-1.0.0.tar.gz",
+    "sha256": "bb72c805b94d62118c07aead930a9acee449b08072bc6fee44d36e2a3805ebcc",
+    "bytes": 153425746,
+    "version": "1.0.0",
+    "disponible": true
+  },
+  "requiere_dependencias": false,
+  "publicado_utc": "2026-12-01T17:35:46Z"
+}
