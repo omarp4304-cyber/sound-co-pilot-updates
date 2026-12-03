@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest_version": "3.0.0",
+  "latest_version": "3.1.0",
   "from_version_hint": "",
   "from_versions": [
     "2.0.0",
@@ -49,19 +49,20 @@
     "2.2.4",
     "2.2.5",
     "2.2.6",
-    "2.2.8"
+    "2.2.8",
+    "3.0.0"
   ],
-  "release_title": "v3.0.0 - Interfaz nueva, letra sincronizada y configuracion a pantalla completa",
-  "release_notes_md": "# Version 3.0.0\n\nSound Co-Pilot 3.0.0 estrena una interfaz nueva, letra sincronizada de las canciones y una\nConfiguracion a pantalla completa. La interfaz clasica sigue disponible. No agrega\ndependencias nuevas.\n\n## Interfaz nueva\n\n- Toda la navegacion en la barra lateral, agrupada en Audio y Herramientas.\n- Panel Sonando a la derecha con la mesa de mezcla completa en pestanas: Mezcla, EQ,\n  Master y Letra.\n- Intro animada del logo de DJ RAM al arrancar, fluida aunque la biblioteca sea grande.\n- Para volver a la interfaz clasica: Configuracion > Apariencia > Usar la interfaz nueva.\n\n## Letra sincronizada\n\n- Pestana Letra del panel Sonando: la linea actual se resalta y avanza sola; pulsar una\n  linea salta a esa parte de la cancion.\n- Marca el coro y las partes instrumentales, y permite elegir que artista canta cada\n  seccion.\n- Fuente: LRCLIB (se envian titulo, artista y duracion de la cancion; se puede apagar) o\n  transcripcion con IA de la voz separada, a peticion.\n- Con la censura del Modo explicito activa, la letra oculta las mismas palabras que el\n  audio.\n\n## Configuracion y apariencia\n\n- Configuracion a pantalla completa con pestanas por categoria y atajos Q/E, flechas,\n  Ctrl+F y Esc.\n- EQ parametrico por stems redisenado con los colores de cada tema.\n- La ventana, la barra de tareas y el panel multimedia de Windows muestran la cancion y el\n  icono de DJ RAM.\n\n## Correcciones\n\n- El recuadro de DJ RAM (Modo Alexa) ya no queda oculto detras del reproductor.\n- Modo explicito: una groseria seguida de un signo de exclamacion ahora si se censura.\n- Aplicacion movil: un titulo numerico o una duracion escrita como m:ss ya no impiden\n  sincronizar el catalogo.\n- Los selectores de graficas por hueco ya no recortan el nombre de la grafica.\n",
-  "published_at_utc_iso": "2026-11-29T01:34:35.275964+00:00",
-  "package_id": "Sound-Co-Pilot-2.1.1-to-3.0.0-cumulative",
-  "patch_sha256": "c412db9a22cbbc419203152b64964de0ca29beb5dcb7176c0a42016f8637873f",
-  "payload_total_bytes": 8518502,
+  "release_title": "v3.1.0 - Motores segun tu equipo, exportar mezcla y biblioteca inteligente",
+  "release_notes_md": "# Version 3.1.0\n\nSound Co-Pilot ahora puede recomendar los motores de audio que mejor se ajustan a tu computadora. También incluye nuevas herramientas para trabajar con tus mezclas y organizar tu biblioteca.\n\n## Motores para tu equipo\n\n- En **Procesamiento de Audio** (al separar stems y en M.E.A.) aparece la tarjeta **Tu equipo**: muestra tu tarjeta de video, procesador y memoria, recomienda los motores que mejor le quedan a tu computadora y dice cuánto tardaría una canción. El botón **Usar lo recomendado** los deja elegidos; la app nunca cambia tu elección por su cuenta.\n- Ahora hay tres motores para separar stems: **Pesado** (tarjeta NVIDIA, máxima calidad), **Mediano** (solo procesador, misma calidad, más lento) y **Ligero** (solo procesador, rápido; un poco de batería puede colarse en \"Resto\").\n- Sin una tarjeta NVIDIA se recomiendan Mediano o Ligero para stems y M.E.A. ligero para mejorar audio.\n- El motor Ligero necesita el runtime de stems instalado. La primera vez prepara su modelo (alrededor de un minuto) y, si faltan los pesos oficiales, los descarga.\n\n## Herramientas musicales\n\n- Exporta una mezcla a WAV, FLAC o MP3 con los volúmenes y efectos aplicados.\n- En Modo Práctica puedes consultar acordes detectados, usar un metrónomo y guardar la voz o el bajo como archivo MIDI.\n- Edita título, artista y otros datos de una pista; MusicBrainz puede ayudarte a encontrar la grabación correcta antes de guardar.\n- Marca favoritos, consulta tu historial y usa listas inteligentes para encontrar música de tu biblioteca.\n- Selecciona varias pistas para poner acciones en cola, como exportar, mejorar el audio o volver a separar los stems.\n\n## Panel rápido\n\nAbre el panel rápido en una ventana pequeña para controlar la reproducción, el volumen, el orden aleatorio y la repetición mientras usas otras aplicaciones.\n\n## Seguridad y estabilidad\n\nLa aplicación valida los límites de tempo y tono y revisa los identificadores usados en listas y acciones en lote.\n",
+  "published_at_utc_iso": "2026-12-03T18:42:15.378630+00:00",
+  "package_id": "Sound-Co-Pilot--to-3.1.0-cumulative",
+  "patch_sha256": "46c73b6bf3e536b40459b040f22d98843bd73511be42dbd73612ceb411ae23f4",
+  "payload_total_bytes": 8977598,
   "requires_restart": true,
   "requires_reinstall_requirements": true,
-  "asset_name": "Sound-Co-Pilot-2.1.1-to-3.0.0-cumulative.scpup",
-  "asset_download_api_url": "https://api.github.com/repos/omarp4304-cyber/sound-co-pilot-updates/releases/assets/806667926",
-  "asset_size_bytes": 4916315,
+  "asset_name": "Sound-Co-Pilot-2.1.1-to-3.1.0-cumulative.scpup",
+  "asset_download_api_url": "https://api.github.com/repos/omarp4304-cyber/sound-co-pilot-updates/releases/assets/828525572",
+  "asset_size_bytes": 5049727,
   "github_repo": "omarp4304-cyber/sound-co-pilot-updates",
-  "release_tag": "v3.0.0"
+  "release_tag": "v3.1.0"
 }
