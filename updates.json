@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "latest_version": "3.1.0",
+  "latest_version": "3.1.1",
   "from_version_hint": "",
   "from_versions": [
     "2.0.0",
@@ -50,19 +50,20 @@
     "2.2.5",
     "2.2.6",
     "2.2.8",
-    "3.0.0"
+    "3.0.0",
+    "3.1.0"
   ],
-  "release_title": "v3.1.0 - Motores segun tu equipo, exportar mezcla y biblioteca inteligente",
-  "release_notes_md": "# Version 3.1.0\n\nSound Co-Pilot ahora puede recomendar los motores de audio que mejor se ajustan a tu computadora. También incluye nuevas herramientas para trabajar con tus mezclas y organizar tu biblioteca.\n\n## Motores para tu equipo\n\n- En **Procesamiento de Audio** (al separar stems y en M.E.A.) aparece la tarjeta **Tu equipo**: muestra tu tarjeta de video, procesador y memoria, recomienda los motores que mejor le quedan a tu computadora y dice cuánto tardaría una canción. El botón **Usar lo recomendado** los deja elegidos; la app nunca cambia tu elección por su cuenta.\n- Ahora hay tres motores para separar stems: **Pesado** (tarjeta NVIDIA, máxima calidad), **Mediano** (solo procesador, misma calidad, más lento) y **Ligero** (solo procesador, rápido; un poco de batería puede colarse en \"Resto\").\n- Sin una tarjeta NVIDIA se recomiendan Mediano o Ligero para stems y M.E.A. ligero para mejorar audio.\n- El motor Ligero necesita el runtime de stems instalado. La primera vez prepara su modelo (alrededor de un minuto) y, si faltan los pesos oficiales, los descarga.\n\n## Herramientas musicales\n\n- Exporta una mezcla a WAV, FLAC o MP3 con los volúmenes y efectos aplicados.\n- En Modo Práctica puedes consultar acordes detectados, usar un metrónomo y guardar la voz o el bajo como archivo MIDI.\n- Edita título, artista y otros datos de una pista; MusicBrainz puede ayudarte a encontrar la grabación correcta antes de guardar.\n- Marca favoritos, consulta tu historial y usa listas inteligentes para encontrar música de tu biblioteca.\n- Selecciona varias pistas para poner acciones en cola, como exportar, mejorar el audio o volver a separar los stems.\n\n## Panel rápido\n\nAbre el panel rápido en una ventana pequeña para controlar la reproducción, el volumen, el orden aleatorio y la repetición mientras usas otras aplicaciones.\n\n## Seguridad y estabilidad\n\nLa aplicación valida los límites de tempo y tono y revisa los identificadores usados en listas y acciones en lote.\n",
-  "published_at_utc_iso": "2026-12-03T18:42:15.378630+00:00",
-  "package_id": "Sound-Co-Pilot--to-3.1.0-cumulative",
-  "patch_sha256": "46c73b6bf3e536b40459b040f22d98843bd73511be42dbd73612ceb411ae23f4",
-  "payload_total_bytes": 8977598,
+  "release_title": "v3.1.1 - Arreglos de seguridad",
+  "release_notes_md": "# Version 3.1.1\n\nEsta actualizacion cierra una via por la que un archivo colocado en la carpeta compartida de Windows podia hacerse pasar por un programa de Python. Tambien comprueba que los modelos descargados sean los oficiales antes de cargarlos.\n\nEl uso diario de Sound Co-Pilot no cambia. La primera vez que abras esta version, la app ajustara los permisos de su carpeta en ProgramData para que otras cuentas locales no puedan escribir ahi.",
+  "published_at_utc_iso": "2026-12-03T19:17:56.036521+00:00",
+  "package_id": "Sound-Co-Pilot--to-3.1.1-cumulative",
+  "patch_sha256": "20bd458323f117e51c82434845e0ec403c2ea049b773cf966a02b3317b590546",
+  "payload_total_bytes": 8986559,
   "requires_restart": true,
   "requires_reinstall_requirements": true,
-  "asset_name": "Sound-Co-Pilot-2.1.1-to-3.1.0-cumulative.scpup",
-  "asset_download_api_url": "https://api.github.com/repos/omarp4304-cyber/sound-co-pilot-updates/releases/assets/828525572",
-  "asset_size_bytes": 5049727,
+  "asset_name": "Sound-Co-Pilot-2.1.1-to-3.1.1-cumulative.scpup",
+  "asset_download_api_url": "https://api.github.com/repos/omarp4304-cyber/sound-co-pilot-updates/releases/assets/828652230",
+  "asset_size_bytes": 5052586,
   "github_repo": "omarp4304-cyber/sound-co-pilot-updates",
-  "release_tag": "v3.1.0"
+  "release_tag": "v3.1.1"
 }
