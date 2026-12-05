@@ -1,5 +1,11 @@
 # Changelog - Sound Co-Pilot Lite (Android)
 
+## 1.3.1 build 5 (2026-12-05)
+
+Etiqueta: `mobile-v1.3.1+5` - emparejada con PC 2.2.8
+
+- Reduce los redibujados de pantalla durante la reproduccion para aliviar el uso de CPU y mejorar la respuesta en telefonos modestos.
+
 ## 1.3.0 build 4 (2026-11-21)
 
 Etiqueta: `mobile-v1.3.0+4` - emparejada con PC 2.2.8
