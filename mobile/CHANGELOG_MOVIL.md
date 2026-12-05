@@ -1,5 +1,11 @@
 # Changelog - Sound Co-Pilot Lite (Android)
 
+## 1.3.2 build 6 (2026-12-05)
+
+Etiqueta: `mobile-v1.3.2+6` - emparejada con PC 2.2.8
+
+- Mejora la fluidez al modificar volumen y mute de stems durante la reproduccion. Solo y presets siguen aplicandose de forma sincronizada a todas las voces.
+
 ## 1.3.1 build 5 (2026-12-05)
 
 Etiqueta: `mobile-v1.3.1+5` - emparejada con PC 2.2.8
