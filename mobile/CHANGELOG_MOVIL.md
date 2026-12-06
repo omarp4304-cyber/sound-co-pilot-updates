@@ -1,5 +1,14 @@
 # Changelog - Sound Co-Pilot Lite (Android)
 
+## 1.3.3 build 7 (2026-12-05)
+
+Etiqueta: `mobile-v1.3.3+7` - emparejada con PC 2.2.8
+
+- Audio fluido en telefonos sencillos: la cancion ya no suena lenta, grave ni entrecortada.
+- El ecualizador por pista se salta cuando esta plano, sin desincronizar los stems.
+- Mas margen de audio en telefonos con menos de 4 GB de RAM.
+- Mover faders y la pantalla ya no traba el reproductor.
+
 ## 1.3.2 build 6 (2026-12-05)
 
 Etiqueta: `mobile-v1.3.2+6` - emparejada con PC 2.2.8
