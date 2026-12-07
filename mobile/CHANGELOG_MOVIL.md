@@ -1,5 +1,14 @@
 # Changelog - Sound Co-Pilot Lite (Android)
 
+## 1.3.4 build 2008 (2026-12-06)
+
+Etiqueta: `mobile-v1.3.4+2008` - emparejada con PC 2.2.8
+
+- Separar stems en el telefono (sin PC): el modelo de 81 MB se descarga la primera vez
+- Separar stems en la PC vinculada desde el telefono
+- Mejorar con M.E.A. lite en el telefono
+- Recomendado 3 GB de RAM o mas para separar en el telefono
+
 ## 1.3.3 build 7 (2026-12-05)
 
 Etiqueta: `mobile-v1.3.3+7` - emparejada con PC 2.2.8
