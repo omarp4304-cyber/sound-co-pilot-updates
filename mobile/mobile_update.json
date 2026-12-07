@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "version": "1.3.3",
-  "mobileBuild": 7,
+  "version": "1.3.4",
+  "mobileBuild": 2008,
   "pairedPcVersion": "2.2.8",
-  "releaseTag": "mobile-v1.3.3+7",
-  "apkUrl": "https://github.com/omarp4304-cyber/sound-co-pilot-updates/releases/download/mobile-v1.3.3%2B7/sound-copilot-lite-1.3.3-build7.apk",
-  "apkName": "sound-copilot-lite-1.3.3-build7.apk",
-  "apkSha256": "8b9c9cbc3d6f358568ceb4ad703581433f5e3a503138955cd9fdaa20cca895bf",
-  "apkSizeBytes": 68632130,
+  "releaseTag": "mobile-v1.3.4+2008",
+  "apkUrl": "https://github.com/omarp4304-cyber/sound-co-pilot-updates/releases/download/mobile-v1.3.4%2B2008/sound-copilot-lite-1.3.4-build2008.apk",
+  "apkName": "sound-copilot-lite-1.3.4-build2008.apk",
+  "apkSha256": "cd7087cb2848febf562df9baf56429ca2b33bc76a6970b0cb11021b06f69e709",
+  "apkSizeBytes": 122552888,
   "apkCertSha256": "b218a628d6c8c6165bc450db8800365559f2d6bfdc0495f42da35810430369cf",
-  "releasedAt": "2026-12-05",
-  "publishedAtUtcIso": "2026-12-06T01:39:41.565451+00:00",
+  "releasedAt": "2026-12-06",
+  "publishedAtUtcIso": "2026-12-07T03:31:14.617265+00:00",
   "avisoTitulo": "Sound Co-Pilot Lite 1.2.0",
   "aviso": "Desde la 1.2.0 la app se actualiza sola: cuando haya version nueva veras un aviso arriba con el boton Actualizar. Si tienes una version anterior que te pasaron a mano, desinstalala una vez e instala la 1.2.0 (Android no deja ponerla encima).",
   "avisoAt": "2026-09-23T23:07:24.740613+00:00",
   "notes": [
-    "Audio fluido en telefonos sencillos: la cancion ya no suena lenta, grave ni entrecortada.",
-    "El ecualizador por pista se salta cuando esta plano, sin desincronizar los stems.",
-    "Mas margen de audio en telefonos con menos de 4 GB de RAM.",
-    "Mover faders y la pantalla ya no traba el reproductor."
+    "Separar stems en el telefono (sin PC): el modelo de 81 MB se descarga la primera vez",
+    "Separar stems en la PC vinculada desde el telefono",
+    "Mejorar con M.E.A. lite en el telefono",
+    "Recomendado 3 GB de RAM o mas para separar en el telefono"
   ]
 }
