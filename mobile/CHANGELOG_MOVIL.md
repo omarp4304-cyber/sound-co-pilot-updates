@@ -1,5 +1,15 @@
 # Changelog - Sound Co-Pilot Lite (Android)
 
+## 1.4.2 build 2011 (2026-12-09)
+
+Etiqueta: `mobile-v1.4.2+2011` - emparejada con PC 3.1.3
+
+- Descargar musica desde el telefono: busca o pega un enlace de YouTube y la cancion llega a Tus descargas (con la PC o directo en el telefono)
+- Al descargar puedes separar en stems o mejorar con M.E.A.
+- Nueva seccion Procesamiento de Audio
+- Los avisos ya no cortan la separacion de stems
+- App mas ligera (94 MB)
+
 ## 1.3.4 build 2008 (2026-12-06)
 
 Etiqueta: `mobile-v1.3.4+2008` - emparejada con PC 2.2.8
