@@ -1,5 +1,14 @@
 # Changelog - Sound Co-Pilot Lite (Android)
 
+## 1.4.5 build 2012 (2026-12-10)
+
+Etiqueta: `mobile-v1.4.5+2012` - emparejada con PC 3.1.3
+
+- Interfaz nueva con el estilo de la app de PC: cabecera grande en la biblioteca, accesos rapidos, filas de canciones y mini reproductor renovados.
+- Intro animada como la de la PC, ligera para telefonos de 3 GB o menos (respeta 'Quitar animaciones').
+- La letra Montserrat ya viene dentro de la app: se ve bien aunque no haya internet.
+- Las portadas usan menos memoria en bibliotecas largas.
+
 ## 1.4.2 build 2011 (2026-12-09)
 
 Etiqueta: `mobile-v1.4.2+2011` - emparejada con PC 3.1.3
