@@ -1,24 +1,23 @@
 {
   "schema_version": 1,
-  "version": "1.4.2",
-  "mobileBuild": 2011,
+  "version": "1.4.5",
+  "mobileBuild": 2012,
   "pairedPcVersion": "3.1.3",
-  "releaseTag": "mobile-v1.4.2+2011",
-  "apkUrl": "https://github.com/omarp4304-cyber/sound-co-pilot-updates/releases/download/mobile-v1.4.2%2B2011/sound-copilot-lite-1.4.2-build2011.apk",
-  "apkName": "sound-copilot-lite-1.4.2-build2011.apk",
-  "apkSha256": "4061dc24757c174c37dc84decd5b66545af316ccb12cd38c3f504cc6c0e2dee0",
-  "apkSizeBytes": 98335268,
+  "releaseTag": "mobile-v1.4.5+2012",
+  "apkUrl": "https://github.com/omarp4304-cyber/sound-co-pilot-updates/releases/download/mobile-v1.4.5%2B2012/sound-copilot-lite-1.4.5-build2012.apk",
+  "apkName": "sound-copilot-lite-1.4.5-build2012.apk",
+  "apkSha256": "d5a908a8bccbf442949440d321eb3c4a5d819344192f95feb148bbd5e2a4317b",
+  "apkSizeBytes": 99565544,
   "apkCertSha256": "b218a628d6c8c6165bc450db8800365559f2d6bfdc0495f42da35810430369cf",
-  "releasedAt": "2026-12-09",
-  "publishedAtUtcIso": "2026-12-09T20:21:21.920368+00:00",
+  "releasedAt": "2026-12-10",
+  "publishedAtUtcIso": "2026-12-10T17:26:01.734158+00:00",
   "avisoTitulo": "Sound Co-Pilot Lite 1.2.0",
   "aviso": "Desde la 1.2.0 la app se actualiza sola: cuando haya version nueva veras un aviso arriba con el boton Actualizar. Si tienes una version anterior que te pasaron a mano, desinstalala una vez e instala la 1.2.0 (Android no deja ponerla encima).",
   "avisoAt": "2026-09-23T23:07:24.740613+00:00",
   "notes": [
-    "Descargar musica desde el telefono: busca o pega un enlace de YouTube y la cancion llega a Tus descargas (con la PC o directo en el telefono)",
-    "Al descargar puedes separar en stems o mejorar con M.E.A.",
-    "Nueva seccion Procesamiento de Audio",
-    "Los avisos ya no cortan la separacion de stems",
-    "App mas ligera (94 MB)"
+    "Interfaz nueva con el estilo de la app de PC: cabecera grande en la biblioteca, accesos rapidos, filas de canciones y mini reproductor renovados.",
+    "Intro animada como la de la PC, ligera para telefonos de 3 GB o menos (respeta 'Quitar animaciones').",
+    "La letra Montserrat ya viene dentro de la app: se ve bien aunque no haya internet.",
+    "Las portadas usan menos memoria en bibliotecas largas."
   ]
 }
